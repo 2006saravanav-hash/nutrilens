@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+.git
+.env
+.env.local
+.env.*.local
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+__pycache__
+.DS_Store
+Thumbs.db

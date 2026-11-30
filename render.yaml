@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nutriai-calorie-tracker
+    runtime: node
+    plan: free
+    buildCommand: "node --version"
+    startCommand: "node server.js"
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: /tmp/calorie_tracker.db
+      - key: GEMINI_API_KEY
+        sync: false
